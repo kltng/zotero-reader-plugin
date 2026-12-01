@@ -2,7 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { inputs } from "@zotero-reader-bridge/shared";
 import type { client } from "./client.js";
 export function createServer(call: ReturnType<typeof client>) {
-  const mcp = new McpServer({ name: "zotero-reader-bridge", version: "0.3.2" });
+  const mcp = new McpServer({ name: "zotero-reader-bridge", version: "0.3.3" });
   const workflow =
     "Save the selection locator returned by reader_get_context. Use reader_read({mode:'passage', at:locator}) and reader_navigate({to:locator}) with that saved locator.";
   for (const op of [

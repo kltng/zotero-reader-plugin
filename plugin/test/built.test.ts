@@ -60,7 +60,7 @@ function boot() {
     logError,
     sandbox,
     h,
-    start: () => runInContext('startup({rootURI:"",version:"0.3.2"})', sandbox),
+    start: () => runInContext('startup({rootURI:"",version:"0.3.3"})', sandbox),
   };
 }
 it("packages the required Zotero 10.0.x manifest fields", () => {
@@ -68,13 +68,13 @@ it("packages the required Zotero 10.0.x manifest fields", () => {
   const zip = new AdmZip("plugin/build/zotero-reader-bridge.xpi");
   expect(JSON.parse(zip.readAsText("manifest.json"))).toMatchObject({
     name: "Zotero Reader Bridge",
-    version: "0.3.2",
+    version: "0.3.3",
     applications: {
       zotero: {
         id: "zotero-reader-bridge@local",
         strict_min_version: "10.0",
         strict_max_version: "10.0.*",
-        update_url: "https://localhost/zotero-reader-bridge/updates.json",
+        update_url: "https://github.com/kltng/zotero-reader-plugin/releases/latest/download/updates.json",
       },
     },
   });

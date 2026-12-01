@@ -17,7 +17,9 @@ When there are duplicate reader tabs (verified live), use the original tab and r
 
 ## Install and upgrade
 
-Use Node ≥ 22.13.0 and pnpm 11.15.0.
+Download `zotero-reader-bridge.xpi` from [GitHub Releases](https://github.com/kltng/zotero-reader-plugin/releases). In Zotero, choose **Tools → Plugins → Install Plugin From File** and select the downloaded XPI. Starting with 0.3.3, Zotero checks GitHub Releases for plugin updates automatically.
+
+To build the plugin and MCP server from source, use Node ≥ 22.13.0 and pnpm 11.15.0.
 
 ```sh
 pnpm install --frozen-lockfile
@@ -27,7 +29,7 @@ pnpm lint
 pnpm test
 ```
 
-In Zotero, choose **Tools → Plugins → Install Plugin From File** and select `plugin/build/zotero-reader-bridge.xpi`. For each upgrade, always bump the plugin version in its package and manifest before building and reinstalling. Reinstalling the same version failed in the owner’s profile. The current release is 0.3.2. Never run `zotero-plugin-scaffold serve` against a daily profile.
+To install a local build, use the same menu and select `plugin/build/zotero-reader-bridge.xpi`. For each upgrade, always bump the plugin version in its package and manifest before building and reinstalling. Reinstalling the same version failed in the owner’s profile. Never run `zotero-plugin-scaffold serve` against a daily profile.
 
 Add the stdio server to your MCP client configuration. Substitute the absolute path to your checkout and, if necessary, the absolute path to Node. Restart the MCP client after upgrading the server.
 

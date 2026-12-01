@@ -94,7 +94,7 @@ it("advertises six object-root tools and returns one JSON text item over MCP", a
   try {
     await server.connect(b);
     await agent.connect(a);
-    expect(agent.getServerVersion()).toEqual({ name: "zotero-reader-bridge", version: "0.3.2" });
+    expect(agent.getServerVersion()).toEqual({ name: "zotero-reader-bridge", version: "0.3.3" });
     const { tools } = await agent.listTools();
     expect(tools.map((t) => t.name)).toEqual([
       "reader_list_tabs",

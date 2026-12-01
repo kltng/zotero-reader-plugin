@@ -1,10 +1,10 @@
 {
   "name": "@zotero-reader-bridge/plugin",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm typecheck && node build.mjs",
+    "build": "pnpm typecheck && node build.mjs && node scripts/make-updates-json.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "eslint src test zotero-plugin.config.ts"
   },
