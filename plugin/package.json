@@ -1,0 +1,22 @@
+{
+  "name": "@zotero-reader-bridge/plugin",
+  "version": "0.3.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm typecheck && node build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src test zotero-plugin.config.ts"
+  },
+  "dependencies": {
+    "@zotero-reader-bridge/shared": "workspace:0.1.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "zotero-plugin-scaffold": "0.8.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kltng/zotero-reader-plugin.git"
+  }
+}

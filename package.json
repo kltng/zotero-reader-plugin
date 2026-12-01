@@ -1,0 +1,27 @@
+{
+  "name": "zotero-reader-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.15.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @zotero-reader-bridge/shared build && pnpm --filter @zotero-reader-bridge/plugin build && pnpm --filter @zotero-reader-bridge/server build",
+    "test": "pnpm --filter @zotero-reader-bridge/shared build && pnpm --filter @zotero-reader-bridge/plugin build && tsc -p tsconfig.tests.json && vitest run",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "pnpm --filter @zotero-reader-bridge/shared build && tsc -p plugin/tsconfig.json && tsc -p server/tsconfig.json --noEmit && tsc -p tsconfig.tests.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/adm-zip": "0.5.8",
+    "@types/node": "24.7.0",
+    "adm-zip": "0.5.18",
+    "eslint": "10.7.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.64.0",
+    "vitest": "4.1.10",
+    "jsdom": "26.1.0"
+  }
+}

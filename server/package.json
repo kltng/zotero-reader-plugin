@@ -1,0 +1,27 @@
+{
+  "name": "@zotero-reader-bridge/server",
+  "version": "0.3.2",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "zotero-reader-bridge": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint src test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@zotero-reader-bridge/shared": "workspace:0.1.0",
+    "zod": "4.4.3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["ES2023", "DOM"],
+    "types": ["node", "vitest"]
+  },
+  "include": [
+    "vitest.config.ts",
+    "shared/src/**/*.ts",
+    "shared/test/**/*.ts",
+    "plugin/src/**/*.ts",
+    "plugin/test/**/*.ts",
+    "server/src/**/*.ts",
+    "server/test/**/*.ts"
+  ],
+  "exclude": ["plugin/build/**", "**/dist/**", "**/node_modules/**"]
+}

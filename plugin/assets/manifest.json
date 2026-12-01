@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Reader Bridge",
+  "description": "Read the current location and selection in open Zotero readers.",
+  "version": "0.3.2",
+  "applications": {
+    "zotero": {
+      "id": "zotero-reader-bridge@local",
+      "update_url": "https://localhost/zotero-reader-bridge/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}

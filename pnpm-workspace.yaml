@@ -1,0 +1,8 @@
+packages:
+  - plugin
+  - server
+  - shared
+
+allowBuilds:
+  "@swc/core": true
+  esbuild: true

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.dev-profile/
+.env
+*_output.log
+*_result.json
+.DS_Store
+.pnpm-store/
